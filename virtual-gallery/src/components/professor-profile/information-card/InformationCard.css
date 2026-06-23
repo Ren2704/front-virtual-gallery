@@ -1,0 +1,25 @@
+.card {
+    background: white;
+    border-radius: 28px;
+    padding: 22px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 28px rgba(0, 20, 60, 0.08);
+    transition: all 0.2s;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a3b6e;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: -0.2px;
+    border-left: 4px solid #3b82f6;
+    padding-left: 14px;
+}
+
+.card-content {
+    width: 100%;
+}

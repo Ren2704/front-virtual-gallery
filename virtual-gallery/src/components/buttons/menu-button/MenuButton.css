@@ -1,0 +1,21 @@
+.menu-item {
+    margin-bottom: 10px;
+    font-size: 15px;
+    width: 100%;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    background: white;
+    color: #1e3a8a;
+    transition: 0.25s;
+}
+
+.menu-item:hover {
+    background: #e0f2fe;
+}
+
+.menu-item.active {
+    background: #60a5fa;
+    color: white;
+}

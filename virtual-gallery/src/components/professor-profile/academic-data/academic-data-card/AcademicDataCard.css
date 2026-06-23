@@ -1,0 +1,28 @@
+.info-card {
+    background: #f9fbfe;
+    border-radius: 20px;
+    padding: 16px 14px;
+    transition: 0.1s;
+    border: 1px solid #eef2f9;
+}
+
+.info-card span {
+    font-size: 12px;
+    font-weight: 500;
+    color: #5f6c86;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.info-card strong {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a3b6e;
+    margin: 8px 0 4px 0;
+}
+
+.info-card small {
+    font-size: 12px;
+    color: #6b7b9b;
+}

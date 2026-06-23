@@ -1,0 +1,74 @@
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+.input-group label .required-star {
+    color: #ef4444;
+    margin-left: 4px;
+}
+
+.input-group textarea {
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(147, 197, 253, 0.5);
+    outline: none;
+    font-size: 15px;
+    background: white;
+    transition: 0.25s;
+    resize: vertical;
+    min-height: 80px;
+}
+
+.input-group input,
+.input-group select {
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(147, 197, 253, 0.5);
+    outline: none;
+    font-size: 15px;
+    background: white;
+    transition: 0.25s;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.2);
+}
+
+.input-group input::placeholder,
+.input-group select::placeholder,
+.input-group textarea::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}
+
+.input-group .error-message {
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.input-group .helper-text {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+    .input-group input,
+    .input-group select,
+    .input-group textarea {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+}

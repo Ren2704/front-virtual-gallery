@@ -1,0 +1,25 @@
+.full-edit-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #ffffff;
+    border: 1px solid #cbdff5;
+    padding: 12px 0;
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #1e4b8f;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.full-edit-btn:hover {
+    background: #eef5ff;
+    border-color: #3b82f6;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 760px) {
+    .full-edit-btn {
+        width: 100%;
+    }
+}

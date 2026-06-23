@@ -1,0 +1,31 @@
+.detail-row {
+    font-size: 14px;
+    color: #334155;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #1e3a8a;
+    min-width: auto;
+    display: inline-block;
+}
+
+.detail-value {
+    font-weight: 500;
+    color: #1e293b;
+}
+
+@media (max-width: 760px) {
+    .detail-row {
+        justify-content: center;
+    }
+
+    .detail-label {
+        width: 100%;
+        text-align: left;
+    }
+}

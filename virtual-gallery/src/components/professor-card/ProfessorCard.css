@@ -1,0 +1,109 @@
+.professor-card {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(15px);
+    border-radius: 24px;
+    padding: 25px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 10px 30px rgba(96, 165, 250, 0.12);
+    transition: 0.3s;
+}
+
+.professor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(96, 165, 250, 0.18);
+}
+
+.professor-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+    border: 5px solid #eff6ff;
+}
+
+.info {
+    text-align: center;
+}
+
+.info h3 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.info p {
+    color: #64748b;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.edit-btn,
+.delete-btn,
+.recover-btn {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.edit-btn:hover {
+    background: #bfdbfe;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
+.recover-btn {
+    background: #bbf7d0;
+    color: #065f46;
+}
+
+.recover-btn:hover {
+    background: #86efac;
+}
+
+@media (max-width: 768px) {
+    .professor-card {
+        padding: 20px;
+    }
+
+    .professor-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .info h3 {
+        font-size: 20px;
+    }
+
+    .info p {
+        font-size: 14px;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

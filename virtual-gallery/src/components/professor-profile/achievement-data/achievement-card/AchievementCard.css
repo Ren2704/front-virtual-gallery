@@ -1,0 +1,21 @@
+.achievement-card {
+    background: #fafcff;
+    padding: 16px 18px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    border: 1px solid #ecf3fd;
+    transition: 0.1s;
+}
+
+.achievement-card strong {
+    font-size: 16px;
+    font-weight: 700;
+    color: #193e70;
+    display: block;
+}
+
+.achievement-card p {
+    font-size: 13px;
+    color: #57709c;
+    margin-top: 8px;
+}

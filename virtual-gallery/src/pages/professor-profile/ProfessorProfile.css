@@ -1,0 +1,211 @@
+.page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    min-height: 100vh;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.profile-header h1 {
+    font-size: 22px;
+    color: #0f2b5e;
+    letter-spacing: -0.3px;
+    font-weight: 700;
+}
+
+.profile-header p {
+    font-size: 13px;
+    color: #4b5e7c;
+    margin-top: 4px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.profile-top {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.avatar-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-top img {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
+    background: #eef2ff;
+}
+
+.change-photo-btn {
+    background: none;
+    border: 1px solid #cbd5e1;
+    background-color: #f9fafc;
+    padding: 6px 16px;
+    border-radius: 60px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #2c3e66;
+    cursor: pointer;
+    transition: 0.2s;
+    width: fit-content;
+}
+
+.change-photo-btn:hover {
+    background: #eef2ff;
+    border-color: #3b82f6;
+    color: #1e4bd2;
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.profile-info h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f2b5e;
+    margin-bottom: 16px;
+    letter-spacing: -0.4px;
+}
+
+.details-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.bio-section {
+    margin-top: 20px;
+    background: #fafcff;
+    padding: 18px 20px;
+    border-radius: 24px;
+    border: 1px solid #e9eff8;
+    transition: 0.2s;
+}
+
+.bio-section strong {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f4880;
+    display: block;
+    margin-bottom: 12px;
+    letter-spacing: -0.2px;
+}
+
+.bio-text {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #1f2f4e;
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 20px;
+    border-left: 3px solid #3b82f6;
+    margin-top: 4px;
+}
+
+.academic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.current-job-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(105deg, #f1f6fe 0%, #ffffff 100%);
+    padding: 16px 20px;
+    border-radius: 24px;
+    margin-bottom: 20px;
+    border: 1px solid #e2ecfc;
+}
+
+.job-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #103a6b;
+    margin-bottom: 6px;
+}
+
+.job-period {
+    font-size: 13px;
+    color: #55709c;
+}
+
+.badge {
+    font-size: 12px;
+    padding: 5px 14px;
+    border-radius: 100px;
+    background: #d9f0e3;
+    color: #1e6f3f;
+    font-weight: 600;
+}
+
+.timeline-modern {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 6px;
+}
+
+.button-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.button-group .full-edit-btn {
+    margin-top: 0;
+    width: 100%;
+}
+
+@media (max-width: 760px) {
+    .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .profile-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .details-list {
+        align-items: center;
+    }
+    .bio-section {
+        text-align: left;
+    }
+    .academic-grid {
+        grid-template-columns: 1fr;
+    }
+    .current-job-card {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}

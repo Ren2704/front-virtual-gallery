@@ -1,0 +1,47 @@
+.edit-btn {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-inline: 4px;
+    transition: 0.2s;
+
+    background: #bfdbfe;
+    color: #1e3a8a;
+}
+
+.edit-btn:hover {
+    background: #93c5fd;
+}
+
+.delete-btn {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-inline: 4px;
+    transition: 0.2s;
+
+    background: #fecaca;
+    color: #991b1b;
+}
+
+.delete-btn:hover {
+    background: #fca5a5;
+}
+
+.recover-btn {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-inline: 4px;
+    transition: 0.2s;
+
+    background: #bbf7d0;
+    color: #065f46;
+}
+
+.recover-btn:hover {
+    background: #86efac;
+}

@@ -1,0 +1,30 @@
+.bg-circle {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+}
+
+.circle-1 {
+    width: 420px;
+    height: 420px;
+    background: #93c5fd;
+    top: -160px;
+    left: -160px;
+    opacity: 0.5;
+}
+
+.circle-2 {
+    width: 420px;
+    height: 420px;
+    background: #60a5fa;
+    bottom: -160px;
+    right: -160px;
+    opacity: 0.4;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef8ff, #dbeeff, #c8e7ff);
+    background-attachment: fixed;
+}
